@@ -1,3 +1,4 @@
 - from and to the same stop
 - from a stop to another stop that is easiest to reach by walking (used to cause segfaults)
+- stop indexes larger than the number of stops in the timetable
 - stress test with a large number of random requests
