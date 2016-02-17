@@ -31,6 +31,19 @@ void bitset_clear(bitset_t *self) {
 ```
 
 ### Benchmark
+```c
+#include "bitset.h"
+
+int main() {
+    uint64_t i = 10000;
+    bitset_t *bitset = bitset_new(100000000);
+    while (i) {
+        i--;
+        bitset_clear(bitset);
+    }
+}
+```
+
 ```bash
 gcc -O2 -o bench-naive benchmark.c bitset.c
 gcc -O2 -o bench-bzero benchmark.c bitset-bzero.c
