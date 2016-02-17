@@ -79,7 +79,7 @@ bool bitset_get(bitset_t *self, uint32_t index) {
 
     return !_mm_testz_si128 (t,t);
 }
-
+```
 Our second implementation should test 128bit values. The performance is so poor we wonder if someone has a clue what might have gone wrong.
 ```c
 bool bitset_get(bitset_t *self, uint32_t index) {
