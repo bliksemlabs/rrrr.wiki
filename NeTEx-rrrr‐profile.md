@@ -1,4 +1,4 @@
-# NeTEx rrrr-profile
+# Introduction
 Historically rrrr uses a proprietary column store database format for performance reasons and the ability to memory map the file.
 The binary database is generated from a source file or database via a Python script.
 NeTEx (Network Timetable Exchange) is a standard which allows exchanging complex timetable information in a standardised fashion.
@@ -8,6 +8,8 @@ The format is virtually analogous to the structures used internally, one key dif
 
 The export below gives an impression what attributes are currently defined and how data should be made available.
 A Python script to export a timetable4.dat using the format below is being created.
+
+## NeTEx-example
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
